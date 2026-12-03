@@ -1,0 +1,6 @@
+{
+  "name": "第33小组主页 · 项目作品",
+  "description": "小组主页，展示代码量统计与四则运算项目，并提供小组成员的 GitHub 入口。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

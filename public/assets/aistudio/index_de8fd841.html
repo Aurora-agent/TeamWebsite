@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1020" />
+    <meta name="description" content="小组主页，展示代码量统计与四则运算项目，并提供小组成员的 GitHub 入口。" />
+    <title>小组主页 · 项目作品</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-glow" aria-hidden="true"></div>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="小组主页，返回页面顶部">
+          <span class="brand-mark">T<span class="brand-dot">.</span></span>
+          <span class="brand-label">TEAM / PROJECTS</span>
+        </a>
+        <button class="menu-button" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="主导航">
+          <a href="#about">小组首页</a>
+          <a href="#projects">项目作品</a>
+          <a class="nav-members" href="#members">小组成员 <span aria-hidden="true">↓</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container" id="about" aria-labelledby="hero-heading">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> WELCOME TO OUR SPACE</div>
+          <h1 id="hero-heading">欢迎来到<br /><span class="gradient-text">第33小组主页<span class="period" aria-hidden="true">.</span></span></h1>
+          <p class="hero-lead">网页工具 · 开发实践</p>
+          <p class="hero-description">从代码量统计到四则运算练习，体验我们的小组项目。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">浏览项目 <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#members">小组成员 <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-meta"><span class="meta-line"></span> WEB TOOLS · TEAM PROJECTS</div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orb orb-main"><span>T</span></div>
+          <div class="float-card float-card-top"><span class="float-icon">{ }</span><span>CREATE<br /><strong>WITH CODE</strong></span></div>
+          <div class="float-card float-card-bottom"><span class="status-dot"></span><span>ALWAYS CURIOUS</span></div>
+          <div class="visual-cross cross-one">+</div>
+          <div class="visual-cross cross-two">+</div>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-heading">
+            <div><p class="section-kicker">01 / SELECTED WORK</p><h2 id="projects-heading">项目作品<span class="heading-dot">.</span></h2></div>
+            <p class="section-intro">浏览项目简介，打开在线版本体验。</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card project-card-blue">
+              <div class="project-topline"><span class="project-number">PROJECT / 01</span><span class="project-type">WEB APP</span></div>
+              <div class="project-art code-art" aria-hidden="true">
+                <div class="mini-window">
+                  <div class="window-dots"><i></i><i></i><i></i></div>
+                  <div class="window-row"><span class="row-label">src</span><span class="row-bar bar-blue"></span><span class="row-value">//</span></div>
+                  <div class="window-row"><span class="row-label">tests</span><span class="row-bar bar-purple"></span><span class="row-value">//</span></div>
+                  <div class="window-row"><span class="row-label">docs</span><span class="row-bar bar-cyan"></span><span class="row-value">//</span></div>
+                  <div class="window-footer"><span>CODE ANALYSIS</span><span class="window-total">{...}</span></div>
+                </div>
+                <div class="art-spark spark-a">✦</div>
+              </div>
+              <div class="project-content">
+                <div class="project-title-row"><h3>代码量统计</h3><span class="project-arrow" aria-hidden="true">↗</span></div>
+                <div class="project-description">
+                  <p>CodeCount 用来了解一个代码库有多大、主要使用哪些语言。选择或拖入项目文件夹后，工具直接在浏览器里分析文件，支持按 <code>.gitignore</code> 或自定义排除目录缩小统计范围，并自动跳过二进制文件。源码全程留在本地。</p>
+                  <p>结果按语言汇总文件数、代码行、注释行和空白行。语言规模图可以比较各语言的代码量，行构成图展示不同类型行数的占比，明细表支持排序。统计结果可导出为 CSV 或 JSON，方便保存或进一步分析。</p>
+                </div>
+                <div class="project-bottom"><span class="tag">代码分析</span><a href="https://codecount-analyzer.genshin8888.chatgpt.site" target="_blank" rel="noopener noreferrer" aria-label="打开代码量统计项目">访问项目 <span aria-hidden="true">↗</span></a></div>
+              </div>
+            </article>
+            <article class="project-card project-card-purple">
+              <div class="project-topline"><span class="project-number">PROJECT / 02</span><span class="project-type">WEB APP</span></div>
+              <div class="project-art math-art" aria-hidden="true">
+                <div class="math-symbol symbol-plus">+</div><div class="math-symbol symbol-divide">÷</div>
+                <div class="calculator">
+                  <div class="calculator-screen">24 <span>÷</span> 6 <span>=</span> <strong>4</strong></div>
+                  <div class="calculator-keys"><i>7</i><i>8</i><i>9</i><i>×</i><i>4</i><i>5</i><i>6</i><i>−</i><i>1</i><i>2</i><i>3</i><i class="key-accent">+</i></div>
+                </div>
+              </div>
+              <div class="project-content">
+                <div class="project-title-row"><h3>四则运算</h3><span class="project-arrow" aria-hidden="true">↗</span></div>
+                <div class="project-description">
+                  <p>「算术之间」提供在线练习和图片批改。练习时可设置题量、操作数范围和运算步数，选择练习的运算类型及是否包含括号。在线作答支持计时、暂停和续答，交卷后可查看正确率、错题和每道题的正确答案。</p>
+                  <p>已有纸面练习时，可以导入清晰的印刷体算式照片。工具会在浏览器中识别算式和作答内容，核对或修正后即可自动批改。照片在本地处理，完成的练习和批改结果可在当前浏览器的历史记录中回看。</p>
+                </div>
+                <div class="project-bottom"><span class="tag">数学工具</span><a href="https://arithmetic-studio-wht.genshin8888.chatgpt.site" target="_blank" rel="noopener noreferrer" aria-label="打开四则运算项目">访问项目 <span aria-hidden="true">↗</span></a></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section github-section" id="members" aria-labelledby="members-heading">
+        <div class="container">
+          <div class="github-panel">
+            <div class="github-copy">
+              <p class="section-kicker">02 / TEAM</p>
+              <h2 id="members-heading">小组成员<span>.</span></h2>
+              <p>在 GitHub 上查看小组成员的公开项目。</p>
+              <div class="member-links">
+                <a class="button button-light" href="https://github.com/Aurora-agent" target="_blank" rel="noopener noreferrer">Aurora-agent 的 GitHub <span aria-hidden="true">↗</span></a>
+                <a class="button button-light" href="https://github.com/wht-888" target="_blank" rel="noopener noreferrer">wht-888 的 GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="github-decoration" aria-hidden="true"><div class="github-ring ring-one"></div><div class="github-ring ring-two"></div><div class="github-letter">G</div><span class="github-star star-one">✦</span><span class="github-star star-two">✳</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="#top" aria-label="小组主页，返回页面顶部">T<span>.</span></a><span>© <span id="year"></span> 小组主页. Made with curiosity.</span><a href="#top">返回顶部 ↑</a></div></footer>
+  </body>
+</html>
