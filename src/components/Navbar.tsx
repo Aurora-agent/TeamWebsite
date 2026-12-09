@@ -17,7 +17,6 @@ export function Navbar({ scrolled, hidden = false }: NavbarProps) {
 
   return (
     <header
-      id="top"
       className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
         hidden ? 'pointer-events-none -translate-y-4 opacity-0' : 'translate-y-0 opacity-100'
       } ${

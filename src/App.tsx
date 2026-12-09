@@ -161,7 +161,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="relative min-h-screen bg-[#07090f] text-[#f3f6fc]">
+    <div id="top" className="relative min-h-screen bg-[#07090f] text-[#f3f6fc]">
       {/* Fixed Full-Bleed Three.js Architectural Sculpture Canvas */}
       <div
         className={`fixed inset-0 z-0 h-screen w-screen overflow-hidden ${
